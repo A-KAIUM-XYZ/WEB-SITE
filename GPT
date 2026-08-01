@@ -1,0 +1,17 @@
+GitHub Upload Guide for AIR EURO TOURS AND TRAVELS
+You do not need to upload anything yet because the website files have not been
+created.
+Files you will upload later:
+index.html - Main homepage
+style.css - Website design
+script.js - JavaScript functions
+README.md - Project guide
+images/logo.png - Your logo
+images/banner.jpg - Banner image
+Steps:
+1. Create a GitHub account.
+2. Create a new repository named air-euro-tours.
+3. Upload all website files.
+4. Open Settings > Pages.
+5. Select Deploy from Branch > main.
+6. Save. Your website will be live in a few minutes.
